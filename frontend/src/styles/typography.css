@@ -1,0 +1,28 @@
+.app-title {
+  margin: 0;
+  font-size: 1.4rem;
+  letter-spacing: 0.02em;
+}
+
+.app-subtitle {
+  margin: 4px 0 0;
+  font-size: 0.9rem;
+  color: var(--accent-soft);
+}
+
+.section-title {
+  margin: 18px 0 8px;
+  font-size: 0.95rem;
+  color: var(--accent-soft);
+}
+
+.muted-text {
+  color: var(--text-muted);
+  font-size: 0.82rem;
+}
+
+.error-text {
+  color: var(--danger);
+  font-size: 0.88rem;
+  margin: 6px 0 0;
+}

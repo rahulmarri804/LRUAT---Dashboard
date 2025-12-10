@@ -1,0 +1,42 @@
+/* Reset-ish */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+  height: 100%;
+  margin: 0;
+}
+
+body {
+  font-family: var(--font-sans);
+  color: var(--text-main);
+  background: radial-gradient(circle at 20% 0%, #2f1b5a 0, var(--bg) 55%);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* Links that look like links (used in auth pages) */
+.link-btn {
+  border: none;
+  background: none;
+  color: var(--accent-soft);
+  cursor: pointer;
+  padding: 0;
+  font-size: 0.86rem;
+}
+.link-btn:hover {
+  text-decoration: underline;
+}
+
+/* Code text chip */
+.code {
+  font-family: var(--font-mono);
+  background: rgba(255, 255, 255, 0.06);
+  padding: 2px 6px;
+  border-radius: 999px;
+}

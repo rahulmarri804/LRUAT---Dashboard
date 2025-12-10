@@ -1,0 +1,41 @@
+.form {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.form-label {
+  display: flex;
+  flex-direction: column;
+  font-size: 0.9rem;
+  gap: 6px;
+}
+
+.input,
+select,
+textarea {
+  border-radius: var(--radius-sm);
+  border: 1px solid #4b5563;
+  background: rgba(18, 13, 36, 0.9);
+  color: var(--text-main);
+  padding: 9px 10px;
+  font-size: 0.92rem;
+}
+
+.input:focus,
+select:focus,
+textarea:focus {
+  outline: 1px solid var(--accent);
+  border-color: var(--accent);
+}
+
+.helper-text {
+  font-size: 0.82rem;
+  color: var(--text-muted);
+  margin-top: 2px;
+}
+
+/* Upload input spacing */
+input[type="file"] {
+  padding: 6px 0;
+}

@@ -1,0 +1,29 @@
+.pill {
+  font-size: 0.78rem;
+  padding: 4px 10px;
+  border-radius: 999px;
+  border: 1px solid rgba(148, 163, 184, 0.7);
+}
+
+.risk-badge {
+  display: inline-block;
+  padding: 4px 10px;
+  border-radius: 999px;
+  font-size: 0.78rem;
+  font-weight: 600;
+}
+
+.risk-low {
+  background: rgba(16, 185, 129, 0.12);
+  color: #79f0c6;
+}
+
+.risk-med {
+  background: rgba(249, 115, 22, 0.12);
+  color: #fed7aa;
+}
+
+.risk-high {
+  background: rgba(248, 113, 113, 0.13);
+  color: #fecaca;
+}

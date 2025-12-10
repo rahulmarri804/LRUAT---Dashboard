@@ -1,0 +1,25 @@
+:root {
+  /* Palette (no black+blue) */
+  --bg: #120d24;                 /* deep purple */
+  --bg-elevated: #1a1432;        /* card base */
+  --bg-elevated-soft: #241c42;   /* card gradient end */
+  --border-subtle: #34285a;
+
+  --accent: #f97316;             /* orange */
+  --accent-soft: #fed7aa;        /* pale orange */
+  --accent-strong: #ea580c;      /* deeper orange */
+
+  --text-main: #f9fafb;
+  --text-muted: #a3a6b1;
+  --danger: #f97373;
+
+  --radius-lg: 14px;
+  --radius-sm: 8px;
+
+  --shadow-soft: 0 18px 45px rgba(0, 0, 0, 0.45);
+
+  --font-sans: system-ui, -apple-system, Segoe UI, Roboto, "SF Pro Text",
+    Ubuntu, Cantarell, "Helvetica Neue", Arial, sans-serif;
+  --font-mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas,
+    "Liberation Mono", "Courier New", monospace;
+}

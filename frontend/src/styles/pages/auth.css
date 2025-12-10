@@ -1,0 +1,14 @@
+.auth-card {
+  max-width: 440px;
+  margin: auto;
+  padding: 28px 26px 24px;
+  border-radius: var(--radius-lg);
+  background: linear-gradient(145deg, rgba(44, 32, 84, 0.98), rgba(18, 13, 36, 0.98));
+  box-shadow: var(--shadow-soft);
+}
+.auth-card .app-title {
+  font-size: 1.6rem;
+}
+.auth-card .app-subtitle {
+  margin-bottom: 18px;
+}

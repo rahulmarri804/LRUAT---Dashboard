@@ -1,0 +1,18 @@
+/* Small layout helpers */
+.run-meta p {
+  margin: 4px 0;
+  font-size: 0.85rem;
+}
+
+.upload-form {
+  margin-bottom: 10px;
+}
+
+/* Accessible hiding without display:none */
+.visually-hidden {
+  position: absolute !important;
+  height: 1px; width: 1px;
+  overflow: hidden;
+  clip: rect(1px, 1px, 1px, 1px);
+  white-space: nowrap;
+}

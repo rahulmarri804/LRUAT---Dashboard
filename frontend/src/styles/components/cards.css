@@ -1,0 +1,22 @@
+.card {
+  background: linear-gradient(
+    150deg,
+    var(--bg-elevated) 0,
+    var(--bg-elevated-soft) 100%
+  );
+  border-radius: var(--radius-lg);
+  padding: 18px;
+  box-shadow: var(--shadow-soft);
+  border: 1px solid var(--border-subtle);
+}
+
+.card-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 10px;
+}
+.card-header h2 {
+  margin: 0;
+  font-size: 1rem;
+}

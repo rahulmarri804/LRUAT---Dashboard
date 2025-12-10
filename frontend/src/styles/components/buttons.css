@@ -1,0 +1,42 @@
+.btn {
+  border-radius: 999px;
+  border: none;
+  padding: 9px 16px;
+  font-size: 0.9rem;
+  cursor: pointer;
+  font-weight: 500;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  transition: background 0.15s ease, transform 0.05s ease, box-shadow 0.12s ease;
+}
+
+.btn:active {
+  transform: translateY(1px);
+}
+
+.primary-btn {
+  background: radial-gradient(circle at top left, var(--accent-strong), var(--accent));
+  color: #1a1a1a;
+  box-shadow: 0 12px 30px rgba(248, 113, 22, 0.45);
+}
+
+.primary-btn:hover {
+  filter: brightness(1.05);
+}
+
+.ghost-btn {
+  background: transparent;
+  color: var(--text-main);
+  border: 1px solid rgba(148, 163, 184, 0.7);
+}
+
+.ghost-btn:hover {
+  background: rgba(35, 27, 70, 0.85);
+}
+
+.small {
+  padding: 6px 12px;
+  font-size: 0.8rem;
+}
